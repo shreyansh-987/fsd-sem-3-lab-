@@ -1,0 +1,25 @@
+body {
+  background-color: #1a1a1a;
+  color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav,
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: #4da3ff;
+  font-weight: bold;
+}
